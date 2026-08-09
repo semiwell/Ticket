@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Indie Night Festival">
+  <defs>
+    <linearGradient id="gi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="60%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gi)"/>
+  <circle cx="620" cy="110" r="170" fill="#8B5CF6" opacity=".25"/>
+  <circle cx="140" cy="420" r="150" fill="#EC4899" opacity=".16"/>
+  <g transform="translate(400 245)" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round">
+    <circle r="118" opacity=".16"/>
+    <circle r="88" opacity=".28"/>
+    <path d="M-30 -78 A88 88 0 0 1 56 -64" stroke="#8B5CF6" stroke-width="7"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="352" cy="188" r="8" opacity=".9"/>
+    <circle cx="480" cy="290" r="6" opacity=".7"/>
+    <circle cx="300" cy="330" r="5" opacity=".6"/>
+    <circle cx="560" cy="170" r="7" opacity=".75"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="60" y="392" font-size="15" opacity=".8" letter-spacing="4">INDIE · MUSIC · NIGHT</text>
+    <text x="60" y="440" font-size="38" font-weight="700">Indie Night</text>
+    <text x="60" y="484" font-size="38" font-weight="700">Festival</text>
+  </g>
+</svg>

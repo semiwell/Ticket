@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Budi Santoso avatar">
+  <defs>
+    <linearGradient id="a3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="60" fill="url(#a3)"/>
+  <circle cx="60" cy="46" r="22" fill="#ffffff" opacity=".9"/>
+  <path d="M18 118 Q18 78 60 74 Q102 78 102 118 Z" fill="#ffffff" opacity=".9"/>
+  <text x="60" y="61" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0F766E">BS</text>
+</svg>

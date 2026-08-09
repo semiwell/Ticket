@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Startup Summit Indonesia">
+  <defs>
+    <linearGradient id="gs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gs)"/>
+  <circle cx="690" cy="90" r="150" fill="#ffffff" opacity=".08"/>
+  <circle cx="90" cy="440" r="170" fill="#ffffff" opacity=".06"/>
+  <g transform="translate(392 235)">
+    <rect x="-120" y="-120" width="240" height="240" rx="28" fill="#0F172A" opacity=".85"/>
+    <path d="M-85 55 L-85 -15 L-50 -15 L-50 10 L-20 10 L-20 -45 L15 -45 L15 -15 L48 -15 L48 30 L15 30 L15 55 Z" fill="#ffffff" opacity=".9"/>
+    <path d="M-30 15 L10 15 L10 45 L-30 45 Z" fill="#38BDF8"/>
+    <path d="M-58 -40 L-58 18 L-40 18 L-40 -40 Z" fill="#F59E0B" opacity=".9"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="60" y="392" font-size="15" opacity=".85" letter-spacing="4">STARTUP · BUSINESS · SUMMIT</text>
+    <text x="60" y="440" font-size="38" font-weight="700">Startup Summit</text>
+    <text x="60" y="484" font-size="38" font-weight="700">Indonesia 2026</text>
+  </g>
+</svg>

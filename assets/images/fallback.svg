@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Evently event placeholder">
+  <defs>
+    <linearGradient id="fb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#fb)"/>
+  <circle cx="400" cy="194" r="74" fill="#ffffff" opacity=".16"/>
+  <path d="M400 121 L408 150 L438 152 L414 170 L422 199 L400 182 L378 199 L386 170 L362 152 L392 150 Z" fill="#ffffff" opacity=".9"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="400" y="340" text-anchor="middle" font-size="42" font-weight="700">Evently</text>
+    <text x="400" y="384" text-anchor="middle" font-size="18" opacity=".85">Temukan Event. Pesan Tiket. Ciptakan Momen.</text>
+  </g>
+</svg>

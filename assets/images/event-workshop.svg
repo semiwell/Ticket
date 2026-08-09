@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Creative Workshop 2026">
+  <defs>
+    <linearGradient id="gw" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gw)"/>
+  <circle cx="130" cy="100" r="190" fill="#ffffff" opacity=".08"/>
+  <circle cx="680" cy="430" r="220" fill="#ffffff" opacity=".07"/>
+  <g transform="translate(400 230)">
+    <rect x="-130" y="-130" width="260" height="260" rx="32" fill="#ffffff" opacity=".14" transform="rotate(12)"/>
+    <path d="M-95 -45 L-20 -95 L55 -55 L95 -20 L35 70 L-65 85 L-105 30 Z" fill="#ffffff" opacity=".92"/>
+    <path d="M-30 -60 L-15 -30 L-45 -15 L-15 -5 L-30 25 L-2 5 L22 22 L8 -8 L36 -18 L6 -32 L18 -62 Z" fill="#F97316" opacity=".85"/>
+    <circle cx="60" cy="55" r="14" fill="#ffffff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="60" y="392" font-size="15" opacity=".85" letter-spacing="4">WORKSHOP · CREATIVE · 2026</text>
+    <text x="60" y="440" font-size="38" font-weight="700">Creative</text>
+    <text x="60" y="484" font-size="38" font-weight="700">Workshop 2026</text>
+  </g>
+</svg>

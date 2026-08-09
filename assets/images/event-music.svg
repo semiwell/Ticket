@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Jakarta Music Festival">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6C5CE7"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <circle cx="130" cy="430" r="200" fill="#ffffff" opacity=".05"/>
+  <circle cx="690" cy="80" r="130" fill="#ffffff" opacity=".07"/>
+  <circle cx="400" cy="250" r="260" fill="none" stroke="#ffffff" stroke-width="2" opacity=".08"/>
+  <g opacity=".8" fill="#ffffff">
+    <circle cx="612" cy="150" r="14"/>
+    <circle cx="660" cy="142" r="14"/>
+    <rect x="622" y="40" width="6" height="112" rx="3"/>
+    <path d="M622 46 C650 50 668 62 674 78 C662 70 646 64 628 62 Z" fill="#ffffff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="60" y="392" font-size="15" opacity=".8" letter-spacing="4">MUSIC · LIVE · 2026</text>
+    <text x="60" y="440" font-size="38" font-weight="700">Jakarta Music</text>
+    <text x="60" y="484" font-size="38" font-weight="700">Festival</text>
+  </g>
+</svg>

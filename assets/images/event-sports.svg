@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Urban Sports Weekend">
+  <defs>
+    <linearGradient id="gs2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gs2)"/>
+  <circle cx="120" cy="110" r="160" fill="#ffffff" opacity=".09"/>
+  <circle cx="670" cy="430" r="180" fill="#ffffff" opacity=".07"/>
+  <g transform="translate(400 240)">
+    <rect x="-120" y="-120" width="240" height="240" rx="30" fill="#064E3B" opacity=".8"/>
+    <path d="M-40 -80 L70 -80 L96 0 L70 80 L-40 80 L-64 0 Z" fill="none" stroke="#ffffff" stroke-width="3" opacity=".28"/>
+    <circle r="78" fill="none" stroke="#ffffff" stroke-width="2.5" opacity=".7"/>
+    <circle r="52" fill="none" stroke="#ffffff" stroke-width="2.5" opacity=".55"/>
+    <g stroke="#ffffff" stroke-width="5" stroke-linecap="round">
+      <path d="M-80 0 L-24 0"/>
+      <path d="M24 0 L80 0"/>
+      <path d="M0 -80 L0 -24"/>
+      <path d="M0 24 L0 80"/>
+    </g>
+    <circle cx="72" cy="0" r="9" fill="#F59E0B"/>
+    <circle cx="0" cy="78" r="9" fill="#F59E0B"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="60" y="392" font-size="15" opacity=".85" letter-spacing="4">SPORTS · URBAN · ACTIVE</text>
+    <text x="60" y="440" font-size="38" font-weight="700">Urban Sports</text>
+    <text x="60" y="484" font-size="38" font-weight="700">Weekend</text>
+  </g>
+</svg>
